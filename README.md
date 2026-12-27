@@ -1,5 +1,5 @@
   <div align="center">
-  <a href="https://guns.lol/2ugurugeto"> guns.lol </a> - <a href="https://geto-sugurus.straw.page/"> Strawpage <a> - <a href="https://www.tiktok.com/@suguru_geto_s"> TikTok <a> - <a href="https://x.com/Shrimp_Tofu"> X / Twitter <a> - <a href="https://rentry.co/Sugurgetos "> rentry </a> - <a href="https://suguru-geto.atabook.org/"> 新𝖻𝗈𝗈𝗄 </a>
+ <a href="https://geto-sugurus.straw.page/"> Strawpage <a>  - <a href="https://suguru-geto.atabook.org/"> 新𝖻𝗈𝗈𝗄 </a>
 
 
 <p align="center">
