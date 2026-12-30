@@ -1,5 +1,5 @@
   <div align="center">
- <a href="https://geto-sugurus.straw.page/"> Strawpage <a>  - <a href="https://suguru-geto.atabook.org/"> 新𝖻𝗈𝗈𝗄 </a>
+ <a href="https://geto-sugurus.straw.page/"> Strawpage <a>  - <a href="https://crablunch.atabook.org/"> 新𝖻𝗈𝗈𝗄 </a>
 
 
 <p align="center">
